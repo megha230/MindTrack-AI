@@ -1,0 +1,6 @@
+{
+  "name": "MindTrack AI",
+  "description": "AI-Based Mental Health Monitoring and Early Stress Detection System for students and institutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
